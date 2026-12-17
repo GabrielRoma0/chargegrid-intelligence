@@ -1,7 +1,7 @@
 EV Challenge — GoodWe · Sprint 03
 Turma: 1CCR
 
-Repositório: https://github.com/GabrielRoma0/Sprint-03-Prompt-AI
+Repositório: https://github.com/GabrielRoma0/chargegrid-intelligence
 
 Integrantes:
 

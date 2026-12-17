@@ -49,7 +49,7 @@ com os modelos originais — atualizar `docs/relatorio_modelos.md` e reexecutar
 - [x] Histórico Git com commits organizados por área (schemas, prompts, chain,
       guardrails, demos, evals, docs) — não um commit único
 - [x] Nenhuma API key no histórico do Git (`git log -p` conferido)
-- [x] Repositório público no GitHub: https://github.com/GabrielRoma0/Sprint-03-Prompt-AI
+- [x] Repositório público no GitHub: https://github.com/GabrielRoma0/chargegrid-intelligence
 - [x] `equipe.txt` preenchido (nome, RM, turma e função de cada integrante)
 - [x] `docs/relatorio_evolucao.pdf` (4 de 5 páginas) incluído no repositório
 - [ ] Adicionar o professor como colaborador do repositório (ou confirmar que o

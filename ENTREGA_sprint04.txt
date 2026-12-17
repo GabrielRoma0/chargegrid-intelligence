@@ -2,7 +2,7 @@ EV Challenge — GoodWe · Sprint 04
 Disciplina: Prompt and Artificial Intelligence
 Turma: 1CCR · Grupo 2
 
-Repositório: https://github.com/GabrielRoma0/Sprint-03-Prompt-AI
+Repositório: https://github.com/GabrielRoma0/chargegrid-intelligence
 (mesmo repositório da Sprint 03 — projeto contínuo; a Sprint 04 está na
 seção própria do README.md)
 

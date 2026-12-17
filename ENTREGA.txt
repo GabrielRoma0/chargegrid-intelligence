@@ -2,7 +2,7 @@ EV Challenge — GoodWe · Sprint 03
 Disciplina: Prompt and Artificial Intelligence
 Turma: 1CCR · Grupo 2
 
-Repositório: https://github.com/GabrielRoma0/Sprint-03-Prompt-AI
+Repositório: https://github.com/GabrielRoma0/chargegrid-intelligence
 
 Integrantes:
 Léo Moreno Sambo - RM 569556
